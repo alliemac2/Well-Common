@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Well Common — If you and I don't do it, who will?</title>
+<meta name="description" content="A subscription marketplace where individuals fund the world's best experts to solve real community problems. Health, housing, education, food access, and family care.">
+<meta property="og:title" content="Well Common — If you and I don't do it, who will?">
+<meta property="og:description" content="A subscription marketplace where individuals fund the world's best experts to solve real community problems.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4a7fb8">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="logo fade-in" style="animation-delay: 0.05s">
+    <span class="logo-mark"></span>
+    Well Common
+  </div>
+
+  <h1 class="fade-in" style="animation-delay: 0.15s">
+    If <em>you and I</em> don't do it,<br>who will?
+  </h1>
+
+  <p class="lead fade-in" style="animation-delay: 0.3s">
+    A subscription marketplace where individuals are able to fund the world's best experts to solve real problems.
+  </p>
+  <div class="focus-areas fade-in" style="animation-delay: 0.35s">
+    HEALTH, HOUSING, EDUCATION, FOOD ACCESS, and FAMILY CARE.
+  </div>
+
+  <form class="email-form fade-in" id="email-form" action="https://app.kit.com/forms/9454911/subscriptions
+" method="post" target="_blank" style="animation-delay: 0.45s"> <input type="email" name="email_address" placeholder="your@email.com" aria-label="Email address" required> <button type="submit">Join the waitlist</button> </form>
+  <p class="form-note fade-in" style="animation-delay: 0.55s">
+    Be among the first to know when we launch.
+  </p>
+
+  <div class="how fade-in" style="animation-delay: 0.7s">
+    <div class="how-label">How it works</div>
+    <p class="flow">
+      <strong>Subscribers pay</strong> a monthly or annual fee that funds a shared pool. <strong>The pool pays</strong> the world's best experts &mdash; scientists, doctors, engineers, educators, organizers &mdash; to work on real problems. <strong>The output</strong> is solutions, tools, knowledge, and action.
+    </p>
+
+    <div class="problem-prompt-label">What problem in your community needs solving?</div>
+    <form class="email-form" id="problem-form">
+      <input type="text" placeholder="A problem you'd like to see solved" aria-label="A problem to solve" required>
+      <button type="submit">Submit your problem</button>
+    </form>
+    <p class="form-note" style="margin-bottom: 0;">
+      Your input helps shape what Well Common tackles first.
+    </p>
+
+    <div class="why-section">
+      <div class="why-label">Why choose us?</div>
+      <div class="why-headline">Expertise is misallocated.</div>
+      <p class="why-body">
+        The world's best minds are concentrated in academia, consulting firms, and private industry &mdash; working on problems that generate profit, not necessarily the ones that matter most. There is no efficient mechanism that directs top-tier talent towards community problems.
+      </p>
+      <p class="why-cta">Let's change that!</p>
+    </div>
+
+    <div class="why-section">
+      <div class="why-label">Can this really work?</div>
+      <div class="why-headline">Yes.</div>
+      <p class="why-body">
+        The US charitable giving market by individuals alone is <strong>$392 billion a year</strong>. Let's put that money towards the brightest and best &mdash; truly solving our community problems in a timely fashion.
+      </p>
+    </div>
+
+    <div class="why-section">
+      <div class="why-label">How you can get involved</div>
+      <div class="why-headline">Pick your tier to start.</div>
+
+      <div class="tiers">
+        <div class="tier">
+          <div class="tier-name">Starter</div>
+          <div class="tier-price">$5&ndash;10 / month</div>
+          <div class="tier-desc">Mission alignment, impact updates, community access.</div>
+        </div>
+        <div class="tier">
+          <div class="tier-name">Growth</div>
+          <div class="tier-price">$20&ndash;50 / month</div>
+          <div class="tier-desc">All of the above plus access to expert insights and platform tools.</div>
+        </div>
+        <div class="tier tier-highlight">
+          <div class="tier-name">Ultimate</div>
+          <div class="tier-price">$100+ / month</div>
+          <div class="tier-desc">All of the above plus voting rights on which projects get funded.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="success-toast" id="toast" role="status" aria-live="polite">You're on the list.</div>
+
+<script src="script.js"></script>
+</body>
+</html>
